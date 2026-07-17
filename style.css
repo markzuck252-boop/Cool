@@ -1,0 +1,57 @@
+*, ::before, ::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    height: 100vh;
+    width: 100%;
+     background-image: radial-gradient(circle at 29% 55%, rgba(197,192,192, 0.05) 0%, rgba(197,192,192, 0.05) 4%,transparent 4%, transparent 44%,transparent 44%, transparent 100%),radial-gradient(circle at 85% 89%, rgba(197,192,192, 0.05) 0%, rgba(197,192,192, 0.05) 51%,transparent 51%, transparent 52%,transparent 52%, transparent 100%),radial-gradient(circle at 6% 90%, rgba(197,192,192, 0.05) 0%, rgba(197,192,192, 0.05) 53%,transparent 53%, transparent 64%,transparent 64%, transparent 100%),radial-gradient(circle at 35% 75%, rgba(197,192,192, 0.05) 0%, rgba(197,192,192, 0.05) 6%,transparent 6%, transparent 98%,transparent 98%, transparent 100%),radial-gradient(circle at 56% 75%, rgba(197,192,192, 0.05) 0%, rgba(197,192,192, 0.05) 16%,transparent 16%, transparent 23%,transparent 23%, transparent 100%),radial-gradient(circle at 42% 0%, rgba(197,192,192, 0.05) 0%, rgba(197,192,192, 0.05) 3%,transparent 3%, transparent 26%,transparent 26%, transparent 100%),radial-gradient(circle at 29% 28%, rgba(197,192,192, 0.05) 0%, rgba(197,192,192, 0.05) 51%,transparent 51%, transparent 75%,transparent 75%, transparent 100%),radial-gradient(circle at 77% 21%, rgba(197,192,192, 0.05) 0%, rgba(197,192,192, 0.05) 35%,transparent 35%, transparent 55%,transparent 55%, transparent 100%),radial-gradient(circle at 65% 91%, rgba(197,192,192, 0.05) 0%, rgba(197,192,192, 0.05) 46%,transparent 46%, transparent 76%,transparent 76%, transparent 100%),linear-gradient(206deg, rgb(152,161,240),rgb(126,11,174));
+}
+/* **************
+    NavBar css
+************** */
+span{
+    color: red;
+}
+h1{
+    font-weight: bold;
+    font-size: 3rem;
+    margin-left: 4rem;
+}
+.navBar{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+    align-items: center;
+    background-color: rgb(155, 88, 218);
+    margin-left: 4rem;
+    margin-right: 4rem;
+    border-radius: 4rem;
+}
+button{
+    margin-right: 4rem;
+    cursor: pointer;
+    padding: 10px 48px;
+    border-radius: 6px;
+    border-color: transparent;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: 0.9s
+}
+button:hover{
+    background-color: rgb(185, 185, 174);
+    scale: 1.1;
+}
+li,a{
+    display: inline-block;
+    margin: 19px;
+    color: #000;
+    cursor: pointer;
+    transition: 0.9s;
+}
+li,a:hover{
+    color: #242323;
+}
