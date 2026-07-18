@@ -13,7 +13,7 @@ body{
 /* **************
     NavBar css
 ************** */
-span{
+.sp1{
     color: red;
 }
 h1{
@@ -29,7 +29,7 @@ h1{
     background-color: rgb(155, 88, 218);
     margin-left: 4rem;
     margin-right: 4rem;
-    border-radius: 4rem;
+    border-radius: 4rem;  
 }
 button{
     margin-right: 4rem;
@@ -54,4 +54,27 @@ li,a{
 }
 li,a:hover{
     color: #242323;
+}
+/* Css de right_text */
+.right_text{
+    margin-top: 170px;
+    margin-left: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+h2{
+    font-size: 50px;
+}
+.sp0{
+    font-weight: bold;
+    background-image: linear-gradient(40deg, #ffd89b, rgb(200,0,0));
+    -webkit-background-clip: text;
+    background-clip: text;
+    width: fit-content;
+    color: transparent;
+}
+p{
+    line-height: 25px;
+    font-family: sans-serif;
 }
